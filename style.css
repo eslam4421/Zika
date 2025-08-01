@@ -1,0 +1,93 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(145deg, #1a1a1a, #111);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+  }
+  
+  .card {
+    background: #222;
+    padding: 45px 35px;
+    border-radius: 46px;
+    text-align: center;
+    box-shadow: 0 0 20px rgba(255, 215, 0, 0.1);
+    width: 100%;
+    max-width: 320px;
+  }
+  
+  .avatar {
+    width: 170px;
+    height: 170px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid goldenrod;
+    margin-bottom: 20px;
+  }
+  
+  .name {
+    color: goldenrod;
+    font-size: 28px;
+    margin-bottom: 8px;
+    font-weight: 500;
+  }
+  
+  .title {
+    color: #ccc;
+    font-size: 15px;
+    margin-bottom: 5px;
+  }
+  
+  .year {
+    color: goldenrod;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 25px;
+  }
+  
+  .social-links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 30px;
+  }
+  
+  .social {
+    text-decoration: none;
+    color: #ddd;
+    background-color: #333;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: 500;
+    transition: 0.3s;
+    border: 1px solid #444;
+  }
+  
+  .social:hover {
+    background-color: goldenrod;
+    color: black;
+    transform: scale(1.05);
+    box-shadow: 0 0 10px goldenrod;
+  }
+  
+  .credit {
+    color: #888;
+    font-size: 13px;
+    font-style: italic;
+  }
+  
+  .credit span {
+    color: goldenrod;
+    font-weight: bold;
+  }
+   .m {
+    color: antiquewhite;
+font-size: 12px;
+   }
+
+   .verified-icon {
+font-size: 17px;
+  }
+  
